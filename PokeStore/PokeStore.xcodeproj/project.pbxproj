@@ -10,22 +10,9 @@
 		D1C7B4E62E3C5D7600AAB818 /* PokeStore.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PokeStore.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		D1C7B4F82E3C5D7700AAB818 /* Exceptions for "PokeStore" folder in "PokeStore" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = D1C7B4E52E3C5D7600AAB818 /* PokeStore */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		D1C7B4E82E3C5D7600AAB818 /* PokeStore */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				D1C7B4F82E3C5D7700AAB818 /* Exceptions for "PokeStore" folder in "PokeStore" target */,
-			);
 			path = PokeStore;
 			sourceTree = "<group>";
 		};
